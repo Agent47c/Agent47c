@@ -1,16 +1,45 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-hero-dark.svg">
+    <img alt="Hamza Ramzan. An animated underwater descent over a reef shaped by 52 weeks of GitHub activity. The featured repositories swim past and the depth gauge settles at 140 metres in the sunlit zone." src="./assets/fathom-hero-light.svg" width="100%">
+  </picture>
+</p>
 
-# Hamza Ramzan
+<p align="center"><b>Hamza Ramzan</b> · Software engineer · Computer vision, machine learning, and desktop applications</p>
+<p align="center">
+  <a href="https://hamza-portfolio-three-pi.vercel.app"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="28"></a>
+  <a href="https://www.linkedin.com/in/hamza-ramzan-5516a7272/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a>
+  <a href="mailto:hamza.jani7433@gmail.com"><img src="./assets/links/email.svg" alt="Email" height="28"></a>
+</p>
 
-**Software engineer · Computer vision, machine learning, and desktop applications**
+**On the surface.** I build desktop applications and computer vision tools, from preparing datasets and training models to designing the interfaces people use.
 
-[Portfolio](https://hamza-portfolio-three-pi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hamza-ramzan-5516a7272/) · [Email](mailto:hamza.jani7433@gmail.com)
+**Currently diving into.** Local media workflows with [Anime Vault](https://github.com/Agent47c/Anime-Vault) and batch video generation with [Flow Studio](https://github.com/Agent47c/Flow-Studio).
 
-</div>
+## Dive log
 
-I build desktop applications and computer vision tools, from preparing datasets and training models to designing the interfaces people use.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-log-dark.svg">
+    <img alt="A year of public GitHub activity mapped to a dive. 140 contributions reach 140 metres in the sunlit zone. 29 active days, a longest streak of 3 days, and a longest break of 84 days. 2 followers, 15 stars across owned public repositories, and 2 years on GitHub. Leading languages by code bytes are Python 60%, HTML 23%, JavaScript 8%, TypeScript 7%, CSS 3%." src="./assets/fathom-log-light.svg" width="100%">
+  </picture>
+</p>
 
-## Featured projects
+<details>
+<summary>Reading the dive log</summary>
+
+This snapshot covers **Nov 27, 2025 to Nov 26, 2026**.
+
+- Each public contribution adds one metre of depth. Bubbles mark active days and grow with the day’s contribution count.
+- The logbook shows active days, the longest streak and break, followers, stars, and years on GitHub.
+- Species represent languages by code bytes across owned public repositories. Sonar shows the five featured repositories, with more-starred projects closer to the centre.
+- Each reef coral represents a week. The busiest weeks grow taller, and glowing polyps mark active days.
+
+<sub>Animated SVGs generated with the <a href="https://github.com/Dr-At0mic/README-Templates#fathom--animated-cinematic-nature">Fathom template by Anandhu Suresh</a>. Animation respects reduced-motion settings.</sub>
+
+</details>
+
+## Sightings
 
 <p align="center">
   <a href="https://github.com/Agent47c/Anime-Vault"><img src="assets/cards/anime-vault-card.png" alt="Anime Vault — Windows app for organizing and playing a local anime library and tracking release dates" width="322" /></a>
@@ -58,3 +87,10 @@ I build desktop applications and computer vision tools, from preparing datasets 
 </details>
 
 Open to software engineering, machine learning, and computer vision roles.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-end-dark.svg">
+    <img alt="Back at the surface beside a diver-down buoy and a message in a bottle. Thanks for diving in. Explore the repos or come say hello." src="./assets/fathom-end-light.svg" width="100%">
+  </picture>
+</p>
