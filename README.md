@@ -1,103 +1,190 @@
-# 💫 About Me:
-I’m a software engineer who enjoys building practical systems using machine learning and computer vision, especially real-time detection and tracking applications. I spend a lot of time working with YOLO models, video pipelines, and turning ML ideas into things that actually run well in production.<br>I also have a strong interest in hardware and performance optimization. I’ve been building and tuning PCs for gaming, AI workloads, and content creation for years, and I enjoy finding the balance between efficient hardware usage and clean software design.<br>Previously, I worked in data labeling and QA, which helped me develop a strong eye for detail and a solid understanding of how data quality impacts ML models. These days, I focus on building reliable ML systems, experimenting with new models, and creating simple, usable interfaces for real-world problems.
+<div align="center">
+
+<img src="assets/header.gif" alt="Hamza Ramzan — Software Engineer, AI and Computer Vision" width="100%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1300&color=64B8B0&center=true&vCenter=true&width=520&lines=Building+practical+AI+applications;Exploring+real-time+computer+vision;Turning+ideas+into+usable+software)](https://github.com/Agent47c)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamza-ramzan-5516a7272)
+[![Email](https://img.shields.io/badge/Email-344458?style=flat-square&logo=gmail&logoColor=white)](mailto:hamza.jani7433@gmail.com)
+[![Repositories](https://img.shields.io/badge/Repositories-344458?style=flat-square&logo=github&logoColor=white)](https://github.com/Agent47c?tab=repositories)
+
+</div>
+
+## About Me
+
+I'm a software engineering graduate focused on machine learning and computer vision. I enjoy building end-to-end applications that connect trained models with real-world inputs, efficient inference pipelines, and intuitive user interfaces.
+
+My interests include real-time object detection, multi-object tracking, image segmentation, and model deployment. My background in data annotation and quality assurance has shaped how I approach dataset preparation, model evaluation, and reliability.
+
+I also enjoy computer hardware, system troubleshooting, and performance optimization — understanding how software behaves beyond the code itself.
+
+- **Currently focused on:** Deep learning, computer vision, and ML system design.
+- **Open to:** AI/ML engineering, computer vision, and software engineering opportunities.
+
+## Projects
+
+A collection of applications, experiments and systems I have worked on.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Agent47c/PPE-Detection-System"><img src="assets/project-01.gif" alt="PPE Detection System" width="100%" /></a>
+
+Real-time safety monitoring with YOLO, StrongSORT and PyQt5.
+
+[Repository](https://github.com/Agent47c/PPE-Detection-System) · [Video demo](https://www.youtube.com/watch?v=AlRjiE3LIQQ)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/project-02.gif" alt="Crop AI" width="100%" />
+
+Potato leaf disease classification with a mobile interface and inference API.
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hamza-ramzan-5516a7272) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hamza.jani7433@gmail.com) 
 
-# 💻 Tech Stack
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 👨‍💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+<img src="assets/project-03.gif" alt="Tumor Detection & Segmentation" width="100%" />
 
-### 🧠 Artificial Intelligence & Machine Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+Combining object detection and segmentation for medical image experiments.
 
-### 👁️ Computer Vision
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Ultralytics](https://img.shields.io/badge/Ultralytics-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLOv5%20%7C%20v8%20%7C%2011-00FFFF?style=for-the-badge&logoColor=black)
-![SAM](https://img.shields.io/badge/SAM%20%7C%20SAM2-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![StrongSORT](https://img.shields.io/badge/StrongSORT-24292E?style=for-the-badge)
-![BoxMOT](https://img.shields.io/badge/BoxMOT-512BD4?style=for-the-badge)
-![DeepFace](https://img.shields.io/badge/DeepFace-FF6F00?style=for-the-badge)
-![EfficientNet](https://img.shields.io/badge/EfficientNetV2-4285F4?style=for-the-badge)
 
-### 📊 Data Science & Visualization
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-### ⚙️ Backend & API Development
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+</td>
+<td width="50%" valign="top">
 
-### 🖥️ Desktop & ML Application Development
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white)
+<img src="assets/project-04.gif" alt="DeepSeek Code Generator" width="100%" />
 
-### 📱 Mobile Application Development
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+Local code generation experiments with a simple interactive interface.
 
-### 🗄️ Databases & Backend Services
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### 🚀 DevOps, Cloud & Deployment
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![PyInstaller](https://img.shields.io/badge/PyInstaller-3776AB?style=for-the-badge)
-![Nuitka](https://img.shields.io/badge/Nuitka-FFD43B?style=for-the-badge&logoColor=black)
 
-### 🏷️ Data Annotation & Quality Assurance
-![Label Studio](https://img.shields.io/badge/Label_Studio-FFBA00?style=for-the-badge)
-![CVAT](https://img.shields.io/badge/CVAT-0099FF?style=for-the-badge)
-![Data Annotation](https://img.shields.io/badge/Data_Annotation-455A64?style=for-the-badge)
-![Quality Assurance](https://img.shields.io/badge/Quality_Assurance-2E7D32?style=for-the-badge)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🌐 Web & E-Commerce
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=gsap&logoColor=black)
-![Lenis](https://img.shields.io/badge/Lenis-222222?style=for-the-badge)
+<img src="assets/project-05.gif" alt="Anime World" width="100%" />
 
-### 🔧 Hardware & Computing
-![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![AMD](https://img.shields.io/badge/AMD-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![PC Building](https://img.shields.io/badge/PC_Building-37474F?style=for-the-badge)
-![Hardware Troubleshooting](https://img.shields.io/badge/Hardware_Troubleshooting-546E7A?style=for-the-badge)
+Media library and download management application in development.
 
-### 🎨 Creative Tools
-![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
-![Adobe After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Agent47c&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Agent47c&theme=midnight-purple&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Agent47c&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Agent47c&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Agent47c/Hamza-Portfolio"><img src="assets/project-06.gif" alt="Portfolio Website" width="100%" /></a>
+
+Personal portfolio showcasing projects and engineering experience.
+
+[Repository](https://github.com/Agent47c/Hamza-Portfolio)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More machine learning projects</b></summary>
+
+### Spam Email Classifier
+
+<img src="assets/project-07.gif" alt="Spam Email Classifier" width="440" />
+
+Text classification with count vectors and multinomial naive Bayes.
+
+### Indian House Price Prediction
+
+<img src="assets/project-08.gif" alt="Indian House Price Prediction" width="440" />
+
+Regression model for estimating house prices.
+
+### Real-time Face Analysis
+
+<img src="assets/project-09.gif" alt="Real-time Face Analysis" width="440" />
+
+Live facial analysis experiments.
+
+### California Housing Regression
+
+<img src="assets/project-10.gif" alt="California Housing Regression" width="440" />
+
+Support vector regression experiments on housing data.
+
+### Titanic Survival Prediction
+
+<img src="assets/project-11.gif" alt="Titanic Survival Prediction" width="440" />
+
+Survival classification using a random forest model.
+
+</details>
+
+[Explore all repositories](https://github.com/Agent47c?tab=repositories)
+
+## Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+
+**Machine Learning & Computer Vision**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
+![SAM](https://img.shields.io/badge/SAM%20%2F%20SAM%202-24292F?style=flat-square)
+![BoxMOT](https://img.shields.io/badge/BoxMOT-24292F?style=flat-square)
+
+**Data & Scientific Computing**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Application Development**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-24292F?style=flat-square&logo=flask&logoColor=white)
+![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+**Databases & Engineering Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+![Label Studio](https://img.shields.io/badge/Label_Studio-24292F?style=flat-square)
+![CVAT](https://img.shields.io/badge/CVAT-24292F?style=flat-square)
+
+## GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Agent47c&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;include_all_commits=true&amp;hide_rank=true" alt="GitHub activity statistics" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Agent47c&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;langs_count=6" alt="Most used repository languages" height="165" />
+  <br/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=Agent47c&amp;theme=transparent&amp;hide_border=true" alt="GitHub contribution streak" />
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Agent47c&icon=0&color=11)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+Interested in building reliable, efficient, and practical software.
+
+</div>
