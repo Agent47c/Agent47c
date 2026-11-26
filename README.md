@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="#sightings">Featured projects</a> · <a href="#dive-log">Dive log</a>
+  <a href="#user-content-sightings">Featured projects</a> · <a href="#user-content-dive-log">Dive log</a>
 </p>
 
 **On the surface.** I build desktop applications and computer vision tools, from preparing datasets and training models to designing the interfaces people use.
