@@ -13,19 +13,17 @@ I build desktop applications and computer vision tools, from preparing datasets 
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/Agent47c/Anime-Vault"><img src="assets/cards/anime-vault.png" alt="Anime Vault — Windows app for organizing and playing a local anime library and tracking release dates" width="374" /></a>
-  &ensp;
-  <a href="https://github.com/Agent47c/PPE-Detection-System"><img src="assets/cards/ppe-detection-system.png" alt="PPE Detection System — Monitors protective equipment in video with YOLOv11 and object tracking" width="374" /></a>
+  <a href="https://github.com/Agent47c/Anime-Vault"><img src="assets/cards/anime-vault.png" alt="Anime Vault — Windows app for organizing and playing a local anime library and tracking release dates" width="322" /></a>
+  <a href="https://github.com/Agent47c/PPE-Detection-System"><img src="assets/cards/ppe-detection-system.png" alt="PPE Detection System — Monitors protective equipment in video with YOLOv11 and object tracking" width="322" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Agent47c/Flow-Studio"><img src="assets/cards/flow-studio.png" alt="Flow Studio — Google Flow automation for batch image and video generation" width="374" /></a>
-  &ensp;
-  <a href="https://github.com/Agent47c/WindowsBackupApp"><img src="assets/cards/windows-backup-app.png" alt="Windows Backup App — Backs up and restores application data, settings, and registry entries" width="374" /></a>
+  <a href="https://github.com/Agent47c/Flow-Studio"><img src="assets/cards/flow-studio.png" alt="Flow Studio — Google Flow automation for batch image and video generation" width="322" /></a>
+  <a href="https://github.com/Agent47c/WindowsBackupApp"><img src="assets/cards/windows-backup-app.png" alt="Windows Backup App — Backs up and restores application data, settings, and registry entries" width="322" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Agent47c/Annotation-Viewer"><img src="assets/cards/annotation-viewer.png" alt="Annotation Viewer — Inspects YOLO labels and organizes paired images and annotations" width="374" /></a>
+  <a href="https://github.com/Agent47c/Annotation-Viewer"><img src="assets/cards/annotation-viewer.png" alt="Annotation Viewer — Inspects YOLO labels and organizes paired images and annotations" width="322" /></a>
 </p>
 
 [Browse all repositories →](https://github.com/Agent47c?tab=repositories)
