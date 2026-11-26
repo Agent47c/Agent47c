@@ -12,6 +12,10 @@
   <a href="mailto:hamza.jani7433@gmail.com"><img src="./assets/links/email.svg" alt="Email" height="28"></a>
 </p>
 
+<p align="center">
+  <a href="#sightings">Featured projects</a> · <a href="#dive-log">Dive log</a>
+</p>
+
 **On the surface.** I build desktop applications and computer vision tools, from preparing datasets and training models to designing the interfaces people use.
 
 **Currently diving into.** Local media workflows with [Anime Vault](https://github.com/Agent47c/Anime-Vault) and batch video generation with [Flow Studio](https://github.com/Agent47c/Flow-Studio).
@@ -30,10 +34,10 @@
 
 This snapshot covers **Nov 27, 2025 to Nov 26, 2026**.
 
-- Each public contribution adds one metre of depth. Bubbles mark active days and grow with the day’s contribution count.
+- Each public contribution adds one metre of depth. This dive reaches **140 m**, within the sunlit zone (0–200 m). Bubbles mark active days and grow with the day’s contribution count.
 - The logbook shows active days, the longest streak and break, followers, stars, and years on GitHub.
 - Species represent languages by code bytes across owned public repositories. Sonar shows the five featured repositories, with more-starred projects closer to the centre.
-- Each reef coral represents a week. The busiest weeks grow taller, and glowing polyps mark active days.
+- Each reef coral represents a week. The busiest weeks grow taller, and glowing polyps mark active days. Fathom shows four repository fish in the opening scene. The sonar and Sightings include all five featured projects.
 
 <sub>Animated SVGs generated with the <a href="https://github.com/Dr-At0mic/README-Templates#fathom--animated-cinematic-nature">Fathom template by Anandhu Suresh</a>. Animation respects reduced-motion settings.</sub>
 
